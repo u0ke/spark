@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="cup">
+<path id="Vector" d="M54.4 31.2H61.6C64.1461 31.2 66.5879 32.2114 68.3882 34.0118C70.1886 35.8121 71.2 38.2539 71.2 40.8C71.2 43.3461 70.1886 45.7879 68.3882 47.5882C66.5879 49.3886 64.1461 50.4 61.6 50.4H54.4M14.4 66.4H64.8M28.8 20C33.6 14.4 24 12.8 28.8 7.2M42.4 20C47.2 14.4 37.6 12.8 42.4 7.2" stroke-width="4" stroke-linecap="round" stroke="#4F6EAE"/>
+<path id="Vector_2" d="M12.8 27.2H59.2V38.4C59.2 44.553 56.7557 50.454 52.4049 54.8049C48.054 59.1557 42.153 61.6 36 61.6C29.847 61.6 23.946 59.1557 19.5951 54.8049C15.2443 50.454 12.8 44.553 12.8 38.4V27.2Z" fill="#4F6EAE"/>
+<g id="Group">
+<path id="Vector_3" d="M28 38.4V42.4M44 38.4V42.4M31.2 48.8C34.4 52.5333 37.6 52.5333 40.8 48.8" stroke-width="3.2" stroke-linecap="round" stroke="white"/>
+</g>
+</g>
+</svg>

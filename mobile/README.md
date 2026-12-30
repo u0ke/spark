@@ -1,56 +1,43 @@
-# Welcome to your Expo app 👋
+# Spark
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Spark helps beginner designers practise with short design challenges. The current app shows a temporary “Spark is ready” screen.
 
 ## Get started
 
-1. Install dependencies
+Install Node.js 24 LTS with npm. Open a terminal in `mobile` and run these commands.
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```sh
+npm ci
+npx expo start --go
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+On Windows PowerShell, use `npm.cmd ci` and `npx.cmd expo start --go`.
 
-### Other setup steps
+Connect your phone and computer to the same Wi-Fi network. Install Expo Go and scan the QR code with the iPhone Camera or the scanner in Expo Go on Android. Press Ctrl+C to stop the server.
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## Project guide
 
-## Learn more
+Spark uses React Native, Expo SDK 58, TypeScript and Expo Router. Inter fonts are bundled with the app. Reanimated and Worklets are available for motion.
 
-To learn more about developing your project with Expo, look at the following resources:
+- `src/app` contains routes. The root layout loads fonts and sets up the navigation stack.
+- `src/components` holds reusable views grouped by ui, onboarding, challenge and workspace.
+- `src/constants` holds colors, typography, spacing, corner sizes and image references.
+- `src/animations` contains shared motion settings.
+- `src/context` and `src/hooks` hold shared state and React logic.
+- `src/services`, `src/storage` and `src/data` separate external requests, saved values and local content.
+- `src/types` and `src/utils` hold shared TypeScript types and helper functions.
+- `assets` contains images, icons and fonts. Keep the platform icons and splash files linked in `app.json`.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Git skips empty folders. Create the matching folder when you add its first file.
 
-## Join the community
+## Adding artwork
 
-Join our community of developers creating universal apps.
+Use `assets/images/characters`, `illustrations`, `decorations`, `backgrounds` or `logos` under `assets/images`. Put interface icons in `assets/icons` and local font files in `assets/fonts`.
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Use lowercase names with hyphens, such as `spark-happy.png`. Keep scale variants together as `spark-happy@2x.png` and `spark-happy@3x.png`. Register the base file with a static `require()` in `src/constants/images.ts`. Render local SVG files with `expo-image`. Keep the original format and transparency.
+
+## Working together
+
+Pull the latest changes before starting a task. Use a separate branch and keep each change focused. Run `npx tsc --noEmit`, `npm run lint` and `npx expo-doctor` from `mobile`. Check the app on your phone and include a screenshot with visual changes.
+
+Keep `package-lock.json` with dependency changes. Keep passwords and keys out of Git. Use `.env.example` only for sample values. Ask a teammate to review your pull request.
